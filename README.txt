@@ -1,5 +1,6 @@
-WEB APPLICATION WITH AI:
+WEB APPLICATION AI:
 
-It is an web Application of flask. Used Dall-E2 AI Generative Image creation. Basically it takes no of photos, prompt and model image(male or female)
-Generates output i.e model image wear one colour of different variations dresses with different poses to take prompt
-according to Number of photos and generates images.
+this project is based on web Application of flask. In this used Dall-E-2 AI Generative Image creations. Basically it takes no of photos, prompt and model image(male or female)
+Generates output i.e model image wears one colour dresses with different poses to took prompt.
+
+
